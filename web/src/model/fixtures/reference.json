@@ -1,0 +1,26 @@
+{
+  "sprintiRegionalReference": {
+    "grossAnnualEur": 24000000,
+    "identifiedAnnualSavingsEur": 5500000,
+    "fleetVehicles": 120,
+    "serviceAreaResidents": 360000,
+    "march2024Trips": 106000,
+    "expected": {
+      "residualAnnualEur": 18500000,
+      "grossPerFleetVehicleEur": 200000,
+      "savingsPerFleetVehicleEur": 45833.333333333336,
+      "grossPerResidentEur": 66.66666666666667,
+      "savingsPerResidentEur": 15.277777777777779,
+      "residualPerResidentEur": 51.388888888888886,
+      "annualisedTripsAssumingEqualMonths": 1272000,
+      "grossPerAnnualisedTripEur": 18.867924528301888,
+      "residualPerAnnualisedTripEur": 14.544025157232705
+    }
+  },
+  "minimumCoverageCheck": {
+    "coverageHoursPerYear": 8760,
+    "paidHoursPerWeekAssumption": 40,
+    "weeksPerYear": 52,
+    "expectedFteBeforeAbsences": 4.211538461538462
+  }
+}
