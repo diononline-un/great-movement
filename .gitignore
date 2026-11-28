@@ -1,0 +1,29 @@
+# Node
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+build/
+.next/
+.astro/
+.cache/
+
+# Umgebung
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs & Temp
+*.log
+tmp/
